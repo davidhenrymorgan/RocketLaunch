@@ -19,7 +19,7 @@
 	<key>CFBundleVersion</key>
 	<string>1</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>RocketLaunch uses your location to show you which direction to look for launches from the Space Coast.</string>
+	<string>Space Coast Launch uses your location to show you which direction to look for launches from the Space Coast.</string>
 	<key>NSSupportsLiveActivities</key>
 	<true/>
 	<key>UILaunchScreen</key>

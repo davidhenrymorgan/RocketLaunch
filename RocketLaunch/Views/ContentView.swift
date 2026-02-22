@@ -33,7 +33,7 @@ struct ContentView: View {
                     await viewModel.fetchLaunches()
                 }
             }
-            .navigationTitle("Space Coast Countdown")
+            .navigationTitle("Space Coast Launch")
             .navigationBarTitleDisplayMode(.inline)
             .toolbarColorScheme(.dark, for: .navigationBar)
             .toolbar {
@@ -41,7 +41,7 @@ struct ContentView: View {
                     HStack(spacing: 6) {
                         Image(systemName: "rocket.fill")
                             .foregroundStyle(SpaceTheme.engineOrange)
-                        Text("Space Coast Countdown")
+                        Text("Space Coast Launch")
                             .font(.headline)
                             .foregroundStyle(SpaceTheme.textPrimary)
                     }

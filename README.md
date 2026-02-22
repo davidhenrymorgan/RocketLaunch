@@ -1,4 +1,4 @@
-# Space Coast Countdown
+# Space Coast Launch
 
 A SwiftUI iOS app that tracks upcoming rocket launches from Cape Canaveral and Kennedy Space Center with real-time Live Activity countdowns on your Lock Screen and Dynamic Island.
 

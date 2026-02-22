@@ -2,7 +2,12 @@
 
 ## What This Is
 
-iOS app ("Space Coast Countdown") showing upcoming rocket launches with ActivityKit Live Activities on Lock Screen and Dynamic Island. Targets Space Coast (Cape Canaveral/KSC) users.
+iOS app **"Space Coast Launch"** — shows upcoming rocket launches with ActivityKit Live Activities on Lock Screen and Dynamic Island. Targets Space Coast (Cape Canaveral/KSC) users.
+
+- **Bundle ID:** `com.henryllc.spacecoastlaunch`
+- **Organization:** HENRY LLC
+- **Team ID:** `5TX73VM9YP`
+- **Remote:** `https://github.com/davidhenrymorgan/RocketLaunch`
 
 ## Build System
 
@@ -18,8 +23,8 @@ xcodebuild -project RocketLaunch.xcodeproj -target RocketLaunch -sdk iphoneos bu
 
 ## Two Targets
 
-1. **RocketLaunch** (iOS app) - sources: `RocketLaunch/` + `Shared/`
-2. **RocketLaunchLiveActivityExtension** (widget extension) - sources: `RocketLaunchLiveActivity/` + `Shared/`
+1. **RocketLaunch** (iOS app) — bundle: `com.henryllc.spacecoastlaunch` — sources: `RocketLaunch/` + `Shared/`
+2. **RocketLaunchLiveActivityExtension** (widget extension) — bundle: `com.henryllc.spacecoastlaunch.live-activity` — sources: `RocketLaunchLiveActivity/` + `Shared/`
 
 Both targets compile `Shared/`. Changes to files in `Shared/` must be compatible with both targets (the widget extension cannot use UIKit, CoreLocation, or main-app-only frameworks).
 
